@@ -1,0 +1,14 @@
+hii welcome
+ character and meaning
+ r -- open file for reading(default)
+ w -- open for writing, turncating the file first(overrides)
+ x -- create a new file and open it for writing
+ a -- open for wirting, appending the words at end of existing file
+ b -- binary mode
+ t -- text mode(default)
+ + -- open a disk file for updating(reading and wirting)
+ rb -- reads binary like img,etc
+ wb -- write binary
+ r+ -- read + append (pointer at start)-no turncate
+ w+ -- read + overwrite -turncate
+ a+ -- read + append (pointer at end)-no turncate

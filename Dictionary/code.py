@@ -1,0 +1,6 @@
+dictionary = {
+    "cat" : "a small animal",
+    "table" : ["a peice of furniture", "list of facts & figures"],
+}
+
+print(dictionary)
